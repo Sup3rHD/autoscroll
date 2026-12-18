@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="service_description">Mostra un pannello flottante che fa scorrere automaticamente lo schermo in qualsiasi app. Non legge il contenuto dello schermo.</string>
+</resources>
